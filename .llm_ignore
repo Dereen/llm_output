@@ -1,0 +1,15 @@
+*.jpeg
+*.JPG
+*.HEIC
+*.jpg
+.idea
+ llm_output.txt
+llm
+llm/*
+resized
+resized/*
+scripts
+scripts/*
+thumbnails
+thumbnails/
+.gitignore
